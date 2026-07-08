@@ -19,3 +19,4 @@ This book conforms to the [Terms of Yii Documentation](https://www.yiiframework.
 - [Sentry integration](sentry-integration.md)
 - [Configuring webservers](configuring-webservers/general.md)
 - [Deploying to Docker Swarm](deployment/docker-swarm.md)
+- [PHP + JavaScript/jQuery Security: Scan & Fix Checklist](php-js-security-scan-and-fix.md)
